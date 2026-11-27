@@ -7,7 +7,7 @@
 :root{--green:#145b50;--gold:#e4b85c;--ink:#24342f;--paper:#fffdf7;--soft:#edf5f0}*{box-sizing:border-box}body{margin:0;background:#f3f6f2;color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.7}.top{background:linear-gradient(120deg,#104b43,#247768);color:white;padding:25px 16px 32px;text-align:center}.top .mark{font-size:38px}.top h1{margin:4px 0;font-size:clamp(23px,5vw,34px)}.top p{margin:4px auto;max-width:650px;color:#e3f2ed}.wrap{max-width:1000px;margin:-15px auto 35px;padding:0 14px}.panel{background:white;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 5px 22px #183d3010}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}.progress{height:9px;background:#e8eee9;border-radius:9px;overflow:hidden;margin-top:9px}.progress span{display:block;height:100%;background:var(--gold);width:0;transition:.3s}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.tabs button,.btn{border:0;border-radius:12px;padding:10px 15px;background:var(--soft);color:var(--green);font-weight:bold;cursor:pointer;font-size:15px}.tabs button.active,.btn.primary{background:var(--green);color:white}.letters{display:grid;grid-template-columns:repeat(auto-fit,minmax(65px,1fr));gap:9px}.letter{background:var(--paper);border:1px solid #e7e6d9;border-radius:13px;min-height:67px;font-size:30px;color:var(--green);cursor:pointer}.letter.done{border:2px solid var(--gold);background:#fff9e9}.lesson{text-align:center;background:var(--paper);border:1px solid #eee8d9;border-radius:16px;padding:20px}.big{font-size:clamp(76px,18vw,120px);line-height:1.35;color:var(--green)}.word{font-size:26px;font-weight:bold}.hint{color:#6b7972}.shape{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:12px}.shape span{background:#edf5f0;padding:8px 14px;border-radius:10px;font-size:25px}.actions{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-top:15px}.activity{background:#f7faf7;border-radius:14px;padding:15px;margin-top:15px}.choice{display:block;width:100%;text-align:right;background:white;border:1px solid #dbe6df;border-radius:10px;padding:12px;margin:8px 0;font-size:18px;cursor:pointer}.choice:hover{border-color:var(--green)}input[type=text]{width:100%;padding:12px;border:1px solid #cddbd2;border-radius:10px;font-size:18px}footer{text-align:center;color:#77847d;padding:15px;font-size:13px}@media(min-width:700px){.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}.layout .panel{margin:0}}
 </style></head>
 <body>
-<header class="top"><div class="mark">📚</div><h1>الذكي لتعليم القراءة والكتابة المبكرة</h1><p>رحلة ممتعة مع الحروف والكلمات… خطوة خطوة</p></header>
+<header class="top"><div class="mark">📚</div><h1>الذكي لتعليم القراءة والكتابة المبكرة</h1><p>رحلة ممتعة مع الحروف والكلمات… خطوة خطوة</p><p style="margin:8px 0 0;color:#e8d9b7;font-weight:bold">إعداد وتأليف: مصطفى عبدالله المدار</p></header>
 <main class="wrap">
 <section class="panel"><div class="row"><div><strong>مرحباً يا بطل!</strong><div class="hint">اختر حرفاً وابدأ التعلم والقراءة والكتابة.</div></div><div>إنجازك: <strong id="count">0</strong> / 28 حرفاً</div></div><div class="progress"><span id="bar"></span></div></section>
 <div class="layout">
@@ -29,7 +29,7 @@
 <p class="hint" id="unitHint">اقرأ الأمثلة بصوت واضح، وكررها أكثر من مرة.</p>
 </div>
 </section>
-<footer>إعداد تعليمي أولي — الذكي لتعليم القراءة والكتابة المبكرة</footer>
+<footer>جميع الحقوق محفوظة © — الذكي لتعليم القراءة والكتابة المبكرة</footer>
 </main>
 <script>
 const data=[
